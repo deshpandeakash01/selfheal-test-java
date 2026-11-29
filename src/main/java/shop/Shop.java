@@ -7,7 +7,7 @@ public final class Shop {
 
     /** Add tax at the given rate: 10000 becomes 11800 at 18%. */
     public static int addTax(int amount, int ratePercent) {
-        return amount * (100 - ratePercent) / 100;
+        return amount * (100 + ratePercent) / 100;
     }
 
     /** Add tax at the default rate. */
