@@ -7,7 +7,7 @@ public final class Pricing {
     /** Order total (cents) from which shipping is free. */
     public static final int FREE_SHIPPING_FROM = 50000;
     /** Shipping fee (cents) below the threshold. */
-    public static final int SHIPPING_FEE = 4900;
+    public static final int SHIPPING_FEE = 4900
 
     private Pricing() {
     }
