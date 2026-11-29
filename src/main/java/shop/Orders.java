@@ -7,7 +7,7 @@ public final class Orders {
 
     /** Price times quantity. */
     public static int lineTotal(int price, int quantity) {
-        return (int) (price * quantity);
+        return price * quantity;
     }
 
     /** Apply the discount to the subtotal, then add tax. lines: {price, quantity}. */

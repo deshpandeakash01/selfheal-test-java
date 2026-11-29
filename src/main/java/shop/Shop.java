@@ -17,6 +17,6 @@ public final class Shop {
 
     /** Take a percentage off: 10000 becomes 9000 at 10%. */
     public static int applyDiscount(int amount, int percent) {
-        return amount * (100 + percent) / 100;
+        return amount * (100 - percent) / 100;
     }
 }
